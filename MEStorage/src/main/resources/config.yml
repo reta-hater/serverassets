@@ -1,0 +1,27 @@
+# How often import/export buses run (20 ticks = 1 second)
+bus-interval-ticks: 10
+# Max items one bus can move per run
+bus-items-per-operation: 64
+# Max different item types one storage cell can hold
+max-types-per-cell: 63
+# How often network data is written to disk if something changed
+autosave-seconds: 30
+# Pattern encoder layout: "auto" gives Bedrock (Geyser/Floodgate) players a labelled strip and everyone else the 3x3 picture.
+# Use "grid" or "linear" to force one for all players.
+encoder-layout: auto
+# Unlock the crafting recipes for players when they join
+discover-recipes-on-join: true
+# Autocrafting: how often jobs run, and how many crafts each step may do per run
+crafting-interval-ticks: 10
+crafts-per-run: 16
+# Largest amount that can be requested at once
+max-craft-amount: 10000
+# Max items a machine step may be waiting on at once (stops flooding a machine)
+max-in-flight: 64
+# Total items each storage cell can hold
+cell-capacity:
+  cell_1k: 1024
+  cell_4k: 4096
+  cell_16k: 16384
+  cell_64k: 65536
+  cell_256k: 262144

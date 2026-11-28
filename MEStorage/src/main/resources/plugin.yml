@@ -1,0 +1,17 @@
+name: MEStorage
+version: 1.0.0
+main: com.example.mestorage.MEStoragePlugin
+api-version: '26.3'
+description: AE2-style network storage (cables, drives, cells, terminals, import/export buses).
+commands:
+  mestorage:
+    description: MEStorage commands
+    usage: /mestorage help
+    aliases: [mes]
+permissions:
+  mestorage.use:
+    description: Place and use ME network blocks, and /mestorage help
+    default: true
+  mestorage.admin:
+    description: Use /mestorage give
+    default: op
